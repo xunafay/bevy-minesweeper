@@ -20,7 +20,7 @@ bevy = { version = "0.16.1", default-features = false, features = [
     "png",
 ] }
 colored = "3.0.0"
-rand = "0.9.2"
+rand = "0.9.3"
 
 [features]
 default = ["dynamic_linking", "debug"]
